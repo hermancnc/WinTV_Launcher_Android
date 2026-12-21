@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Kotak Kiri Atas -->
+    <path
+        android:fillColor="#60CDFF"
+        android:pathData="M2,3.5 C2,2.67 2.67,2 3.5,2 L11,2 L11,11 L2,11 Z" />
+    <!-- Kotak Kanan Atas -->
+    <path
+        android:fillColor="#4CC2FF"
+        android:pathData="M13,2 L20.5,2 C21.33,2 22,2.67 22,3.5 L22,11 L13,11 Z" />
+    <!-- Kotak Kiri Bawah -->
+    <path
+        android:fillColor="#0094E5"
+        android:pathData="M2,13 L11,13 L11,22 L3.5,22 C2.67,22 2,21.33 2,20.5 Z" />
+    <!-- Kotak Kanan Bawah -->
+    <path
+        android:fillColor="#0078D4"
+        android:pathData="M13,13 L22,13 L22,20.5 C22,21.33 21.33,22 20.5,22 L13,22 Z" />
+</vector>

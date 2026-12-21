@@ -1,0 +1,4 @@
+<resources>
+
+    <style name="Theme.WinTVLauncher" parent="Theme.AppCompat.DayNight.NoActionBar" />
+</resources>
